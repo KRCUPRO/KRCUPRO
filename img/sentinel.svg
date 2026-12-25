@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Shield with a terminal prompt">
+  <rect width="96" height="96" rx="20" fill="#FFC93C"/>
+  <g fill="none" stroke="#1A1816" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M48 15L76 25V46C76 63 64 75 48 82C32 75 20 63 20 46V25Z" fill="#FFF"/>
+    <path d="M36 38L46 47L36 56M51 57H61"/>
+  </g>
+</svg>
