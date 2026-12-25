@@ -1,84 +1,30 @@
 <div align="center">
 
-| [🇰🇷 한국어](./README.ko.md) | [🇺🇸 English](./README.md) | [🇯🇵 日本語](./README.ja.md) | [🇨🇳 简体中文](./README.zh.md) | [🇪🇸 Español](./README.es.md) |
-| :---: | :---: | :---: | :---: | :---: |
-| [🇫🇷 Français](./README.fr.md) | [🇩🇪 Deutsch](./README.de.md) | [🇷🇺 Русский](./README.ru.md) | [🇧🇷 Português](./README.pt-BR.md) | [🇸🇦 العربية](./README.ar.md) |
+[한국어](./README.ko.md) · [English](./README.md) · [日本語](./README.ja.md) · [简体中文](./README.zh.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Русский](./README.ru.md) · **Português** · [العربية](./README.ar.md)
 
-<a href="https://github.com/KRCUPRO">
-  <img src="./assets/hero.svg" alt="KRCUPRO Hero Banner" width="100%" />
-</a>
-
-<p align="center">
-  <a href="https://github.com/KRCUPRO">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=880&lines=Architecting+Bare-Metal+NixOS+Clusters+%26+FluxCD+GitOps;Engineering+High-Throughput+AI+Gateways+%26+MCP+Runtimes;Deploying+Distributed+Storage+with+Rook+Ceph+%26+Kubernetes;Building+Reliable+Systems+with+Go%2C+Rust+%26+TypeScript" alt="Typing SVG" />
-  </a>
-</p>
-
-<a href="https://github.com/KRCUPRO">
-  <img src="./assets/terminal.svg" alt="Developer Terminal" width="100%" />
-</a>
+<p><img src="./img/banner.svg" alt="KRCUPRO" width="100%"></p>
 
 </div>
 
-<br />
+**Vibe coder. Crio ferramentas de IA e os servidores onde elas rodam.**
 
-### 💡 Visão Executiva (Executive Overview)
+Meus projetos ficaram parados por um tempo. Agora estou retomando um de cada vez.
 
-Olá! Eu sou **KRCUPRO (조효준)** — Engenheiro de Sistemas e Plataformas Cloud-Native especializado em infraestrutura bare-metal declarativa, armazenamento distribuído, gateways de IA de alto rendimento e ambientes de execução para agentes autônomos.
+## Projetos
 
-Projeto sistemas onde **a reprodutibilidade declarativa encontra o desempenho extremo**: desde clusters físicos NixOS de 4 nós com armazenamento Ceph até supervisores nativos em Go orquestrando pipelines MCP distribuídos e microsserviços de alta disponibilidade.
+<p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>Verifica configurações de NixOS e Kubernetes antes do deploy e encontra vulnerabilidades conhecidas.</p>
+<p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">Ver demo</a><br>Compara aluguel, tempo de trajeto e moradias estudantis perto da Universidade Católica de Daegu em um só mapa.</p>
+<p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">Ver demo</a><br>248 telas HTML prontas para abrir, do console de API gateway às landing pages.</p>
 
----
+## Privados por enquanto
 
-<p align="center">
-  <img src="./assets/architecture-pt-br.svg" alt="Architecture Diagram" width="100%">
-</p>
+Vou colocar o link de cada um aqui quando for publicado.
 
-### 🏛️ Pilares de Engenharia e Arquitetura
+<p><img src="./img/cluster.svg" width="48" height="48" align="left" alt=""><b>Cluster</b><br>O NixOS configura as máquinas, o Flux faz o deploy a partir do Git e o Ceph guarda os dados.</p>
+<p><img src="./img/gateway.svg" width="48" height="48" align="left" alt=""><b>Gateway de IA</b><br>Distribui as requisições aos modelos, controla cotas de tokens e troca de canal quando um falha.</p>
+<p><img src="./img/agent.svg" width="48" height="48" align="left" alt=""><b>Agente para Windows</b><br>Um agente de IA para desktop que usa ferramentas via MCP.</p>
+<p><img src="./img/log.svg" width="48" height="48" align="left" alt=""><b>Notas de pesquisa</b><br>Perícia digital e criptografia em Rust, sem dependências externas.</p>
 
-#### 1. 🌐 Infraestrutura Bare-Metal e GitOps Declarativo
-- **Cluster Físico de 4 Nós (`myu`)**: Cluster Kubernetes bare-metal orquestrado via NixOS Flakes (`ken` plano de controle, `decker`, `calder`, `usher` nós de trabalho).
-- **Entrega Contínua GitOps**: Reconciliação automatizada em todo o cluster usando **FluxCD**, gerenciando CNI, controladores dual-ingress e ciclo de vida de certificados TLS.
-- **Armazenamento Distribuído**: Integração de **Rook Ceph** de nível de produção fornecendo volumes de blocos e sistemas de arquivos distribuídos de alta disponibilidade.
+## Tecnologias
 
-#### 2. ⚡ Gateways de IA, Protocolos MCP e Runtimes Autônomos
-- **Gateways de IA Empresariais**: Proxies reversos e roteadores de modelos de alta concorrência (`myu-gateway`, `mcp-gateway`) com cotas de tokens e failover abaixo de 5ms.
-- **Supervisores Nativos de Agentes**: Arquitetura nativa para Windows com **supervisores de processos em Go**, isolamento blue/green em Python e execução idempotente de ferramentas.
-- **Model Context Protocol (MCP)**: Orquestração de servidores MCP distribuídos com segurança de hardware DPAPI e roteamento edge Cloudflare.
-
-#### 3. 🛡️ Perícia de Sistemas e Defesa Ativa de Infraestrutura
-- **SecOps e Painéis de Telemetria**: Telemetria de cluster multinó em tempo real, auditoria de sessões SSH e suítes de mitigação ativa.
-- **Pesquisa de Sistemas sem Dependências**: Implementações criptográficas rigorosas (AEAD, Ed25519, tempo constante) e análise binária de zero alocação (`dev-timeline`).
-
----
-
-### 💻 Stack Tecnológico Abrangente (Technology Stack)
-
-| Domínio | Principais Tecnologias e Ferramentas |
-| :--- | :--- |
-| **Linguagens e Runtimes** | `Go`, `Rust`, `TypeScript`, `Nix`, `Python`, `Shell (Bash / PowerShell)`, `SQL` |
-| **Cloud-Native e Orquestração** | `Kubernetes (Kubeadm)`, `NixOS Flakes`, `FluxCD (GitOps)`, `Rook Ceph`, `Docker / Compose`, `Containerd` |
-| **Gateways de IA e Protocolos** | `Model Context Protocol (MCP)`, `Claude Code Router (CCR)`, `REST / gRPC`, `WebSocket`, `Webhooks` |
-| **Edge, Ingress e Redes** | `Cloudflare Workers / D1 / Queues`, `Nginx`, `WireGuard`, `PCAP / Análise de pacotes` |
-| **Observabilidade e Segurança** | `Painéis de telemetria de cluster`, `Auditoria SSH`, `Defesa ativa`, `Criptografia de tempo constante` |
-
----
-
-### 📁 Repositórios Arquiteturais em Destaque
-
-- **[`kuber-nixos-config`](https://github.com/KRCUPRO/kuber-nixos-config)** — Base declarativa de hosts para o cluster `myu` de 4 nós (NixOS flakes, Ceph, Kubeadm).
-- **[`kuber-infrastructure`](https://github.com/KRCUPRO/kuber-infrastructure)** — Repositório GitOps FluxCD que gerencia CNI, Ingress e cargas de trabalho do cluster.
-- **[`chatgpt-windows-work`](https://github.com/KRCUPRO/chatgpt-windows-work)** — Runtime nativo de MCP com supervisor Go, isolamento blue/green e ingresso Cloudflare.
-- **[`ui-reference-screens`](https://github.com/KRCUPRO/ui-reference-screens)** — Console de operações e telas de referência para gateways de API corporativos.
-- **[`dev-timeline`](https://github.com/KRCUPRO/dev-timeline)** — Diário de pesquisa de sistemas e registro de commits sem dependências externas (2022–presente).
-
----
-
-<div align="center">
-  <a href="https://github.com/KRCUPRO">
-    <img src="./assets/stats.svg" alt="Focus and Capabilities" width="100%" />
-  </a>
-
-  <br /><br />
-  <sub><i>"A simplicidade é o pré-requisito para a confiabilidade. O estado declarativo é o pré-requisito para a tranquilidade."</i></sub>
-</div>
+`Go` `Rust` `TypeScript` `Python` `Nix` `Kubernetes` `Flux` `Ceph` `MCP` `Cloudflare`

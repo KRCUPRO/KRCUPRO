@@ -1,84 +1,30 @@
 <div align="center">
 
-| [🇰🇷 한국어](./README.ko.md) | [🇺🇸 English](./README.md) | [🇯🇵 日本語](./README.ja.md) | [🇨🇳 简体中文](./README.zh.md) | [🇪🇸 Español](./README.es.md) |
-| :---: | :---: | :---: | :---: | :---: |
-| [🇫🇷 Français](./README.fr.md) | [🇩🇪 Deutsch](./README.de.md) | [🇷🇺 Русский](./README.ru.md) | [🇧🇷 Português](./README.pt-BR.md) | [🇸🇦 العربية](./README.ar.md) |
+[한국어](./README.ko.md) · **English** · [日本語](./README.ja.md) · [简体中文](./README.zh.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Русский](./README.ru.md) · [Português](./README.pt-BR.md) · [العربية](./README.ar.md)
 
-<a href="https://github.com/KRCUPRO">
-  <img src="./assets/hero.svg" alt="KRCUPRO Hero Banner" width="100%" />
-</a>
-
-<p align="center">
-  <a href="https://github.com/KRCUPRO">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=880&lines=Architecting+Bare-Metal+NixOS+Clusters+%26+FluxCD+GitOps;Engineering+High-Throughput+AI+Gateways+%26+MCP+Runtimes;Deploying+Distributed+Storage+with+Rook+Ceph+%26+Kubernetes;Building+Reliable+Systems+with+Go%2C+Rust+%26+TypeScript" alt="Typing SVG" />
-  </a>
-</p>
-
-<a href="https://github.com/KRCUPRO">
-  <img src="./assets/terminal.svg" alt="Developer Terminal" width="100%" />
-</a>
+<p><img src="./img/banner.svg" alt="KRCUPRO" width="100%"></p>
 
 </div>
 
-<br />
+**Vibe coder. I build AI tools and the servers they run on.**
 
-### 💡 Executive Overview
+My projects had been on pause. I'm now picking them back up, one at a time.
 
-Hi, I am **KRCUPRO (조효준)** — a Systems & Autonomous AI Agent Architect specializing in declarative bare-metal infrastructure, high-throughput AI gateways, MCP runtimes, and low-level systems & forensics.
+## Projects
 
-I design systems where **declarative reproducibility meets high-performance execution**: from 4-node physical NixOS clusters running Ceph storage to native Go supervisors steering distributed MCP pipelines, autonomous agent runtimes, and low-level security tooling.
+<p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>Checks NixOS and Kubernetes configs for known vulnerabilities before they are deployed.</p>
+<p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">Live demo</a><br>Compares rent, commute time and dorms around Daegu Catholic University on one map.</p>
+<p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">Live demo</a><br>248 ready-to-open HTML screens, from an API gateway console to landing pages.</p>
 
----
+## Private for now
 
-<p align="center">
-  <img src="./assets/architecture-en.svg" alt="Architecture Diagram" width="100%">
-</p>
+I'll link each one here when it opens up.
 
-### 🏛️ Engineering Pillars & Core Architectures
+<p><img src="./img/cluster.svg" width="48" height="48" align="left" alt=""><b>Cluster</b><br>NixOS sets up the machines, Flux deploys from Git, and Ceph stores the data.</p>
+<p><img src="./img/gateway.svg" width="48" height="48" align="left" alt=""><b>AI gateway</b><br>Routes model requests, tracks token quotas, and switches channels when one fails.</p>
+<p><img src="./img/agent.svg" width="48" height="48" align="left" alt=""><b>Windows agent</b><br>A desktop AI agent that uses tools over MCP.</p>
+<p><img src="./img/log.svg" width="48" height="48" align="left" alt=""><b>Research notes</b><br>Forensics and cryptography in Rust, with no external dependencies.</p>
 
-#### 1. 🌐 Bare-Metal Infrastructure & Declarative GitOps
-- **4-Node Physical Cluster (`myu`)**: Designed and operating a bare-metal Kubernetes cluster orchestrated via NixOS Flakes (`ken` control plane, `decker`, `calder`, `usher` worker nodes).
-- **GitOps Continuous Delivery**: Fully automated cluster-wide reconciliation using **FluxCD**, managing CNIs, dual-ingress controllers, and automated TLS lifecycle.
-- **Distributed Storage**: Production-grade **Rook Ceph** integration providing highly available block and shared filesystem volumes across physical NVMe/SSD disks.
+## Stack
 
-#### 2. ⚡ AI Gateways, MCP Protocols & Autonomous Runtimes
-- **Enterprise AI Gateways**: High-concurrency reverse proxy and model routing engines (`myu-gateway`, `mcp-gateway`) featuring token quota enforcement, channel load-balancing, and sub-5ms failover.
-- **Native Agent Supervisors**: Windows-native agent architectures with **Go process supervisors**, blue/green Python worker isolation, and idempotent tool calling engines.
-- **Model Context Protocol (MCP)**: Chaining and orchestrating distributed MCP servers with hardware-backed DPAPI security and edge Cloudflare routing.
-
-#### 3. 🛡️ Systems Forensics & Active Infrastructure Defense
-- **SecOps & Audit Dashboards**: Real-time multi-node cluster telemetry, SSH session auditing, and active mitigation suites.
-- **Zero-Dependency Systems Research**: Rigorous cryptography implementations (AEAD, Ed25519, constant-time validation) and zero-allocation binary forensics (`dev-timeline`).
-
----
-
-### 💻 Comprehensive Technology Stack
-
-| Domain | Core Technologies & Tooling |
-| :--- | :--- |
-| **Languages & Runtimes** | `Go`, `Rust`, `TypeScript`, `Nix`, `Python`, `Shell (Bash / PowerShell)`, `SQL` |
-| **Cloud-Native & Orchestration** | `Kubernetes (Kubeadm)`, `NixOS Flakes`, `FluxCD (GitOps)`, `Rook Ceph`, `Docker / Compose`, `Containerd` |
-| **AI Gateways & Protocols** | `Model Context Protocol (MCP)`, `Claude Code Router (CCR)`, `REST / gRPC`, `WebSocket`, `Webhooks` |
-| **Edge, Ingress & Networking** | `Cloudflare Workers / D1 / Queues`, `Nginx`, `WireGuard`, `PCAP / Packet Forensics` |
-| **Observability & Security** | `Cluster Telemetry Dashboards`, `SSH Audit Systems`, `Active Defense`, `Constant-Time Cryptography` |
-
----
-
-### 📁 Featured Systems & Architectural Repositories
-
-- **[`kuber-nixos-config`](https://github.com/KRCUPRO/kuber-nixos-config)** — Declarative host foundation for the 4-node `myu` cluster (NixOS flakes, Ceph prep, Kubeadm orchestration).
-- **[`kuber-infrastructure`](https://github.com/KRCUPRO/kuber-infrastructure)** — FluxCD GitOps repository managing CNI, Ingress, storage classes, and cluster-wide workloads.
-- **[`chatgpt-windows-work`](https://github.com/KRCUPRO/chatgpt-windows-work)** — Native MCP runtime with Go process supervisor, blue/green workers, and Cloudflare ingress.
-- **[`ui-reference-screens`](https://github.com/KRCUPRO/ui-reference-screens)** — Standalone operations console and architectural reference screens for enterprise API gateways.
-- **[`dev-timeline`](https://github.com/KRCUPRO/dev-timeline)** — Systems research journal and pure zero-dependency cryptography/forensics commit ledger (2022–present).
-
----
-
-<div align="center">
-  <a href="https://github.com/KRCUPRO">
-    <img src="./assets/stats.svg" alt="Focus and Capabilities" width="100%" />
-  </a>
-
-  <br /><br />
-  <sub><i>"Simplicity is prerequisite for reliability. Declarative state is prerequisite for serenity."</i></sub>
-</div>
+`Go` `Rust` `TypeScript` `Python` `Nix` `Kubernetes` `Flux` `Ceph` `MCP` `Cloudflare`

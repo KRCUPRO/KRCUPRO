@@ -1,84 +1,30 @@
 <div align="center">
 
-| [🇰🇷 한국어](./README.ko.md) | [🇺🇸 English](./README.md) | [🇯🇵 日本語](./README.ja.md) | [🇨🇳 简体中文](./README.zh.md) | [🇪🇸 Español](./README.es.md) |
-| :---: | :---: | :---: | :---: | :---: |
-| [🇫🇷 Français](./README.fr.md) | [🇩🇪 Deutsch](./README.de.md) | [🇷🇺 Русский](./README.ru.md) | [🇧🇷 Português](./README.pt-BR.md) | [🇸🇦 العربية](./README.ar.md) |
+[한국어](./README.ko.md) · [English](./README.md) · **日本語** · [简体中文](./README.zh.md) · [Español](./README.es.md) · [Français](./README.fr.md) · [Deutsch](./README.de.md) · [Русский](./README.ru.md) · [Português](./README.pt-BR.md) · [العربية](./README.ar.md)
 
-<a href="https://github.com/KRCUPRO">
-  <img src="./assets/hero.svg" alt="KRCUPRO Hero Banner" width="100%" />
-</a>
-
-<p align="center">
-  <a href="https://github.com/KRCUPRO">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=880&lines=Architecting+Bare-Metal+NixOS+Clusters+%26+FluxCD+GitOps;Engineering+High-Throughput+AI+Gateways+%26+MCP+Runtimes;Deploying+Distributed+Storage+with+Rook+Ceph+%26+Kubernetes;Building+Reliable+Systems+with+Go%2C+Rust+%26+TypeScript" alt="Typing SVG" />
-  </a>
-</p>
-
-<a href="https://github.com/KRCUPRO">
-  <img src="./assets/terminal.svg" alt="Developer Terminal" width="100%" />
-</a>
+<p><img src="./img/banner.svg" alt="KRCUPRO" width="100%"></p>
 
 </div>
 
-<br />
+**バイブコーダーです。AIツールと、それを動かすサーバーを作っています。**
 
-### 💡 プロフィール (Executive Overview)
+しばらく止まっていたプロジェクトを、これからひとつずつ再開します。
 
-はじめまして！宣言型ベアメタルインフラ、分散ストレージ、高スループットAIゲートウェイ、および自律エージェントランタイムを専門とするシステム＆クラウドネイティブエンジニア **KRCUPRO (조효준)** です。
+## 公開プロジェクト
 
-**宣言的な再現性と高パフォーマンスな実行力が両立するアーキテクチャ**を構築します。Rook Ceph分散ストレージを備えた4ノード物理NixOSクラスタから、分散MCPパイプラインを統括するGoスーパーバイザや無停止マイクロサービスまで、妥協のないエンジニアリングを追求しています。
+<p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>NixOSとKubernetesの設定をデプロイ前に検査し、既知の脆弱性を見つけます。</p>
+<p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">デモを見る</a><br>大邱カトリック大学周辺の家賃、通学時間、寮をひとつの地図で比較できます。</p>
+<p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">デモを見る</a><br>そのまま開けるHTML画面が248点。APIゲートウェイの管理画面からランディングページまであります。</p>
 
----
+## まだ非公開
 
-<p align="center">
-  <img src="./assets/architecture-ja.svg" alt="Architecture Diagram" width="100%">
-</p>
+公開したものから、ここにリンクを追加します。
 
-### 🏛️ コアエンジニアリング領域 & アーキテクチャ
+<p><img src="./img/cluster.svg" width="48" height="48" align="left" alt=""><b>クラスター</b><br>NixOSでマシンを構成し、FluxでGitからデプロイし、Cephにデータを保存します。</p>
+<p><img src="./img/gateway.svg" width="48" height="48" align="left" alt=""><b>AIゲートウェイ</b><br>モデルへのリクエストを振り分け、トークン上限を管理し、障害時は別の経路に切り替えます。</p>
+<p><img src="./img/agent.svg" width="48" height="48" align="left" alt=""><b>Windowsエージェント</b><br>MCPでツールを使うデスクトップAIエージェントです。</p>
+<p><img src="./img/log.svg" width="48" height="48" align="left" alt=""><b>研究ノート</b><br>フォレンジックと暗号を、外部ライブラリなしのRustで実装した記録です。</p>
 
-#### 1. 🌐 ベアメタルインフラ & 宣言型GitOps
-- **4ノード物理クラスタ (`myu`)**: NixOS Flakesで一元管理されるベアメタルKubernetesクラスタ（`ken` コントロールプレーン、`decker`, `calder`, `usher` ワーカーノード）。
-- **GitOps継続的デリバリー**: **FluxCD**によるクラスタ全体の自動同期、CNI、デュアルIngress、自動化されたTLSライフサイクル管理。
-- **分散ストレージ**: 物理NVMe/SSDを統合し、高可用なブロックおよび共有ファイルシステムを提供する **Rook Ceph** の運用。
+## 技術スタック
 
-#### 2. ⚡ AIゲートウェイ、MCPプロトコル & 自律ランタイム
-- **エンタープライズAIゲートウェイ**: クォータ管理、負荷分散、5ms未満の自動フェイルオーバーを備えた高並行リバースプロキシ（`myu-gateway`, `mcp-gateway`）。
-- **ネイティブエージェントスーパーバイザ**: **Goプロセススーパーバイザ**、ブルー/グリーンPythonワーカー分離、冪等なツール実行基盤。
-- **Model Context Protocol (MCP)**: ハードウェア暗号金庫（DPAPI）やCloudflareエッジルーティングと連携した分散MCPオーケストレーション。
-
-#### 3. 🛡️ システムフォレンジック & アクティブ防御
-- **SecOps & テレメトリダッシュボード**: マルチノードクラスタのリアルタイム監視、SSHセッション監査、アクティブ防御スイート。
-- **ゼロ依存システム研究**: 定数時間暗号実装（AEAD, Ed25519）とゼロアロケーションバイナリ解析（`dev-timeline`）。
-
----
-
-### 💻 総合技術スタック (Technology Stack)
-
-| ドメイン | 主要技術 & ツール |
-| :--- | :--- |
-| **言語 & ランタイム** | `Go`, `Rust`, `TypeScript`, `Nix`, `Python`, `Shell (Bash / PowerShell)`, `SQL` |
-| **クラウドネイティブ & オーケストレーション** | `Kubernetes (Kubeadm)`, `NixOS Flakes`, `FluxCD (GitOps)`, `Rook Ceph`, `Docker / Compose`, `Containerd` |
-| **AIゲートウェイ & プロトコル** | `Model Context Protocol (MCP)`, `Claude Code Router (CCR)`, `REST / gRPC`, `WebSocket`, `Webhooks` |
-| **エッジ、インプレス & ネットワーク** | `Cloudflare Workers / D1 / Queues`, `Nginx`, `WireGuard`, `PCAP / パケット解析` |
-| **オブザーバビリティ & セキュリティ** | `クラスタテレメトリダッシュボード`, `SSH監査システム`, `アクティブ防御`, `定数時間暗号` |
-
----
-
-### 📁 主なアーキテクチャリポジトリ (Featured Repositories)
-
-- **[`kuber-nixos-config`](https://github.com/KRCUPRO/kuber-nixos-config)** — 4ノード `myu` クラスタの宣言型ホスト基盤（NixOS flakes, Ceph準備, Kubeadm連携）。
-- **[`kuber-infrastructure`](https://github.com/KRCUPRO/kuber-infrastructure)** — CNI、Ingress、ストレージクラスを管理するFluxCD GitOpsリポジトリ。
-- **[`chatgpt-windows-work`](https://github.com/KRCUPRO/chatgpt-windows-work)** — Goスーパーバイザとブルー/グリーン構成を備えたWindowsネイティブMCPランタイム。
-- **[`ui-reference-screens`](https://github.com/KRCUPRO/ui-reference-screens)** — エンタープライズAPIゲートウェイ運用画面およびランディング画面のリファレンス。
-- **[`dev-timeline`](https://github.com/KRCUPRO/dev-timeline)** — ゼロ依存の暗号学・バイナリ解析研究コミット元帳（2022–現在）。
-
----
-
-<div align="center">
-  <a href="https://github.com/KRCUPRO">
-    <img src="./assets/stats.svg" alt="Focus and Capabilities" width="100%" />
-  </a>
-
-  <br /><br />
-  <sub><i>"シンプルさは信頼性の前提条件であり、宣言的な状態は平穏の前提条件である。"</i></sub>
-</div>
+`Go` `Rust` `TypeScript` `Python` `Nix` `Kubernetes` `Flux` `Ceph` `MCP` `Cloudflare`
