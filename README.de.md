@@ -13,6 +13,7 @@ Meine Projekte lagen eine Weile auf Eis. Jetzt nehme ich sie mir eins nach dem a
 
 ## Projekte
 
+<p><img src="./img/sky.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>Steuert Windows-Apps per Sprache, mit lokalen Modellen oder Cloud-APIs.</p>
 <p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>Prüft NixOS- und Kubernetes-Konfigurationen vor dem Deployment auf bekannte Schwachstellen.</p>
 <p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">Demo ansehen</a><br>Vergleicht Mieten, Fahrzeiten und Wohnheime rund um die Katholische Universität Daegu auf einer Karte.</p>
 <p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">Demo ansehen</a><br>248 HTML-Seiten zum direkten Öffnen, von der API-Gateway-Konsole bis zur Landingpage.</p>

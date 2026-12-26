@@ -13,6 +13,7 @@
 
 ## 公开项目
 
+<p><img src="./img/sky.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>用语音操作 Windows 应用，可使用本地模型或云端 API。</p>
 <p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>在部署前检查 NixOS 和 Kubernetes 配置，找出已知漏洞。</p>
 <p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">在线演示</a><br>在一张地图上比较大邱天主教大学周边的房租、通勤时间和宿舍。</p>
 <p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">在线演示</a><br>248 个可直接打开的 HTML 页面，从 API 网关控制台到落地页都有。</p>

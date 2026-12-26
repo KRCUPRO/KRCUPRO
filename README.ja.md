@@ -13,6 +13,7 @@
 
 ## 公開プロジェクト
 
+<p><img src="./img/sky.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>声で指示するとWindowsアプリを操作します。ローカルモデルでもクラウドAPIでも動きます。</p>
 <p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>NixOSとKubernetesの設定をデプロイ前に検査し、既知の脆弱性を見つけます。</p>
 <p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">デモを見る</a><br>大邱カトリック大学周辺の家賃、通学時間、寮をひとつの地図で比較できます。</p>
 <p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">デモを見る</a><br>そのまま開けるHTML画面が248点。APIゲートウェイの管理画面からランディングページまであります。</p>

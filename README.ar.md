@@ -15,6 +15,7 @@
 
 ## المشاريع
 
+<p dir="rtl"><img src="./img/sky.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>يتحكم في تطبيقات Windows بالصوت، بنماذج محلية أو عبر واجهات API سحابية.</p>
 <p dir="rtl"><img src="./img/sentinel.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>يفحص إعدادات NixOS وKubernetes قبل النشر ويكتشف الثغرات المعروفة.</p>
 <p dir="rtl"><img src="./img/housing.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">عرض مباشر</a><br>يقارن الإيجارات وأوقات التنقل والسكن الجامعي حول جامعة دايغو الكاثوليكية على خريطة واحدة.</p>
 <p dir="rtl"><img src="./img/screens.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">عرض مباشر</a><br>248 شاشة HTML جاهزة للفتح، من لوحة تحكم بوابة API إلى صفحات الهبوط.</p>

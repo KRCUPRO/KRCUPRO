@@ -13,6 +13,7 @@
 
 ## Проекты
 
+<p><img src="./img/sky.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>Управляет приложениями Windows голосом: на локальных моделях или через облачные API.</p>
 <p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>Проверяет конфигурации NixOS и Kubernetes до развёртывания и находит известные уязвимости.</p>
 <p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">Открыть демо</a><br>Сравнивает аренду, время в пути и общежития рядом с Католическим университетом Тэгу на одной карте.</p>
 <p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">Открыть демо</a><br>248 готовых HTML-экранов: от консоли API-шлюза до лендингов.</p>
