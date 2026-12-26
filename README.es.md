@@ -14,8 +14,6 @@ Mis proyectos estuvieron en pausa un tiempo. Ahora los estoy retomando uno a uno
 ## Proyectos
 
 <p><img src="./img/sky.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>Controla aplicaciones de Windows con la voz, con modelos locales o API en la nube.</p>
-<p><img src="./img/sentinel.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>Revisa configuraciones de NixOS y Kubernetes antes del despliegue y detecta vulnerabilidades conocidas.</p>
-<p><img src="./img/housing.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">Ver demo</a><br>Compara alquileres, tiempos de trayecto y residencias cerca de la Universidad Católica de Daegu en un solo mapa.</p>
 <p><img src="./img/screens.svg" width="48" height="48" align="left" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">Ver demo</a><br>248 pantallas HTML listas para abrir, desde una consola de API gateway hasta landing pages.</p>
 
 ## Privados por ahora
@@ -24,7 +22,6 @@ Pondré aquí el enlace de cada uno cuando lo publique.
 
 <p><img src="./img/cluster.svg" width="48" height="48" align="left" alt=""><b>Clúster</b><br>NixOS configura las máquinas, Flux despliega desde Git y Ceph guarda los datos.</p>
 <p><img src="./img/gateway.svg" width="48" height="48" align="left" alt=""><b>Pasarela de IA</b><br>Reparte las peticiones a los modelos, controla las cuotas de tokens y cambia de canal si uno falla.</p>
-<p><img src="./img/agent.svg" width="48" height="48" align="left" alt=""><b>Agente para Windows</b><br>Un agente de IA de escritorio que usa herramientas mediante MCP.</p>
 <p><img src="./img/log.svg" width="48" height="48" align="left" alt=""><b>Notas de investigación</b><br>Análisis forense y criptografía en Rust, sin dependencias externas.</p>
 
 ## Tecnologías

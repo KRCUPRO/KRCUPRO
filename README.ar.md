@@ -16,8 +16,6 @@
 ## المشاريع
 
 <p dir="rtl"><img src="./img/sky.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/sky-hub"><b>sky-hub</b></a><br>يتحكم في تطبيقات Windows بالصوت، بنماذج محلية أو عبر واجهات API سحابية.</p>
-<p dir="rtl"><img src="./img/sentinel.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/nix-k8s-sentinel"><b>nix-k8s-sentinel</b></a><br>يفحص إعدادات NixOS وKubernetes قبل النشر ويكتشف الثغرات المعروفة.</p>
-<p dir="rtl"><img src="./img/housing.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/dcu-housing-guide"><b>dcu-housing-guide</b></a> · <a href="https://krcupro.github.io/dcu-housing-guide/">عرض مباشر</a><br>يقارن الإيجارات وأوقات التنقل والسكن الجامعي حول جامعة دايغو الكاثوليكية على خريطة واحدة.</p>
 <p dir="rtl"><img src="./img/screens.svg" width="48" height="48" align="right" alt=""><a href="https://github.com/KRCUPRO/ui-reference-screens"><b>ui-reference-screens</b></a> · <a href="https://krcupro.github.io/ui-reference-screens/">عرض مباشر</a><br>248 شاشة HTML جاهزة للفتح، من لوحة تحكم بوابة API إلى صفحات الهبوط.</p>
 
 ## خاصة حاليًا
@@ -26,7 +24,6 @@
 
 <p dir="rtl"><img src="./img/cluster.svg" width="48" height="48" align="right" alt=""><b>العنقود</b><br>يضبط NixOS الأجهزة، وينشر Flux من Git، ويحفظ Ceph البيانات.</p>
 <p dir="rtl"><img src="./img/gateway.svg" width="48" height="48" align="right" alt=""><b>بوابة الذكاء الاصطناعي</b><br>توزّع طلبات النماذج، وتدير حصص الرموز، وتبدّل القناة عند تعطل إحداها.</p>
-<p dir="rtl"><img src="./img/agent.svg" width="48" height="48" align="right" alt=""><b>وكيل Windows</b><br>وكيل ذكاء اصطناعي لسطح المكتب يستخدم الأدوات عبر MCP.</p>
 <p dir="rtl"><img src="./img/log.svg" width="48" height="48" align="right" alt=""><b>ملاحظات بحثية</b><br>تحليل جنائي رقمي وتشفير بلغة Rust دون اعتماديات خارجية.</p>
 
 ## التقنيات
